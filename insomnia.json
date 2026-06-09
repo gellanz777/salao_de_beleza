@@ -1,0 +1,145 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-05-05T00:00:00.000Z",
+  "__export_source": "insomnia.desktop.app",
+  "resources": [
+    {
+      "_id": "wrk_1",
+      "_type": "workspace",
+      "name": "API Salao"
+    },
+    {
+      "_id": "fld1",
+      "_type": "request_group",
+      "parentId": "wrk_1",
+      "name": "Services"
+    },
+    {
+      "_id": "fld2",
+      "_type": "request_group",
+      "parentId": "wrk_1",
+      "name": "Appointments"
+    },
+    {
+      "_id": "r1",
+      "_type": "request",
+      "parentId": "fld1",
+      "name": "Create Service",
+      "method": "POST",
+      "url": "http://localhost:3000/services",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{ \"nome\": \"Corte\", \"valor\": 50, \"duracao_estimada\": 30 }"
+      }
+    },
+    {
+      "_id": "r2",
+      "_type": "request",
+      "parentId": "fld1",
+      "name": "Get Services",
+      "method": "GET",
+      "url": "http://localhost:3000/services"
+    },
+    {
+      "_id": "r3",
+      "_type": "request",
+      "parentId": "fld1",
+      "name": "Get Service",
+      "method": "GET",
+      "url": "http://localhost:3000/services/1"
+    },
+    {
+      "_id": "r4",
+      "_type": "request",
+      "parentId": "fld1",
+      "name": "Update Service",
+      "method": "PUT",
+      "url": "http://localhost:3000/services/1",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{ \"nome\": \"Novo\", \"valor\": 70, \"duracao_estimada\": 40 }"
+      }
+    },
+    {
+      "_id": "r5",
+      "_type": "request",
+      "parentId": "fld1",
+      "name": "Delete Service",
+      "method": "DELETE",
+      "url": "http://localhost:3000/services/1"
+    },
+    {
+      "_id": "r6",
+      "_type": "request",
+      "parentId": "fld2",
+      "name": "Create Appointment",
+      "method": "POST",
+      "url": "http://localhost:3000/appointments",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{ \"cliente_nome\": \"Joao\", \"data_inicio\": \"2026-05-01T10:00:00\", \"data_fim\": \"2026-05-01T10:45:00\", \"serviceId\": 1 }"
+      }
+    },
+    {
+      "_id": "r7",
+      "_type": "request",
+      "parentId": "fld2",
+      "name": "Get Appointments",
+      "method": "GET",
+      "url": "http://localhost:3000/appointments"
+    },
+    {
+      "_id": "r8",
+      "_type": "request",
+      "parentId": "fld2",
+      "name": "Get Appointment",
+      "method": "GET",
+      "url": "http://localhost:3000/appointments/1"
+    },
+    {
+      "_id": "r9",
+      "_type": "request",
+      "parentId": "fld2",
+      "name": "Update Appointment",
+      "method": "PUT",
+      "url": "http://localhost:3000/appointments/1",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{ \"cliente_nome\": \"Atualizado\" }"
+      }
+    },
+    {
+      "_id": "r10",
+      "_type": "request",
+      "parentId": "fld2",
+      "name": "Delete Appointment",
+      "method": "DELETE",
+      "url": "http://localhost:3000/appointments/1"
+    }
+  ]
+}
